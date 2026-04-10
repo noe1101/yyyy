@@ -1,0 +1,41 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+<title>patente</title>
+</HEAD>
+
+<BODY>
+<h2> inserisci i dati per continuare </h2>
+nome:<input type="text" id="nome">
+<br>
+cognome:<input type="text" id="cognome">
+<br>
+età:<input type="number" id="età">
+<br>
+<button onclick="controlla()">invia</button>
+
+<p id="risultato"></p>
+<img id="img" width="200">
+
+<script>
+funcion controlla() {
+var età=document.getelementbyid("età").value;
+var risultato=document.getelementbyid("risultato");
+var img=document.getelementbyid("img");
+
+if(eta>=18) {
+risultato.innertHTML="patente B";
+img.src="https://tse4.mm.bing.net/th/id/OIP.D1IsWshk4k0ejIo-bS18hAHaEc?rs=1&pid=ImgDetMain&o=7&rm=3";
+} else if (età>=16) {
+risultato.innerHTML="patente A";
+ims.src="https://tse4.mm.bing.net/th/id/OIP.D1IsWshk4k0ejIo-bS18hAHaEc?rs=1&pid=ImgDetMain&o=7&rm=3";
+} else {
+risultato.innerHTML="riprova quando sarai più grande";
+img.src="";
+}
+}
+</script>
+
+</BODY>
+</HTML>
+
